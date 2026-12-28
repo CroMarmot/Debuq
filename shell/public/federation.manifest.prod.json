@@ -1,0 +1,5 @@
+{
+  "demoMfe": "./demo-mfe/remoteEntry.json",
+  "chunaiMfe": "./chunai-mfe/remoteEntry.json",
+  "musicMfe": "./music-mfe/remoteEntry.json"
+}
